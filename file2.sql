@@ -1,0 +1,11 @@
+CREATE TABLE CUSTOMERS (
+    CUSTOMER_ID NUMBER,
+    NAME VARCHAR2(50),
+    EMAIL VARCHAR2(100)
+);
+
+INSERT INTO CUSTOMERS VALUES (101, 'John', 'john@gmail.com');
+INSERT INTO CUSTOMERS VALUES (102, 'Sam', 'sam@gmail.com');
+INSERT INTO CUSTOMERS VALUES (103, 'John', 'john@gmail.com');
+INSERT INTO CUSTOMERS VALUES (104, 'Mary', 'mary@gmail.com');
+
